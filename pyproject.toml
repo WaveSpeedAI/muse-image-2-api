@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-image-2-api"
+version = "0.1.0"
+description = "Meta Muse Image 2 API — Python wrapper for the WaveSpeedAI hosted endpoints"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = ["wavespeed>=2.0.5"]
+
+[project.urls]
+Homepage = "https://wavespeed.ai/models/meta/muse-image-2/text-to-image"
+Repository = "https://github.com/WaveSpeedAI/muse-image-2-api"
+
+[tool.setuptools]
+py-modules = ["muse_image_2"]
